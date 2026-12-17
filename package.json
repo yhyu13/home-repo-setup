@@ -1,0 +1,14 @@
+{
+  "name": "home-repo-setup",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sanitized Home Repo template for multi-repo, multi-agent workflows: entry points, routing, memory, handoff/rewind, reports, dual-account approval, and vault routing.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node scripts/agent_reports.cjs --check",
+    "reports:build": "node scripts/agent_reports.cjs",
+    "reports:check": "node scripts/agent_reports.cjs --check"
+  }
+}

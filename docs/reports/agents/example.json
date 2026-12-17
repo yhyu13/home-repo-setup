@@ -1,0 +1,43 @@
+{
+  "id": "example",
+  "order": "99",
+  "name": "示例 Agent",
+  "role": "演示 per-agent JSON 契约（复制后替换）",
+  "state": "testing",
+  "headline": "示例记录：把本文件复制为你的 <id>.json，再重跑生成器。",
+  "updated": "2026-01-01 06:50 UTC",
+  "tabs": [
+    {
+      "key": "now",
+      "label": "现在",
+      "sections": [
+        {
+          "h": "当前状态",
+          "p": ["展示这张页面的来源是 example.json；HTML 由 scripts/agent_reports.cjs 生成，不手改。"],
+          "ul": ["只写本人负责的内容", "缺数据写未采集", "改完运行生成器并 --check"]
+        },
+        {
+          "h": "示例检查",
+          "table": {
+            "head": ["检查项", "状态", "证据"],
+            "rows": [
+              ["格式校验", { "state": "done" }, "node scripts/agent_reports.cjs --check"],
+              ["真实数据", { "state": "todo" }, "尚未接入真实成员"],
+              ["发布前复核", { "state": "blocked" }, "等待负责人确认"]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-01-01",
+      "title": "模板示例日",
+      "items": [
+        { "text": "搭好 per-agent 对齐页骨架", "state": "done", "ref": "docs/agents/per-agent-reports.md" },
+        { "text": "把示例替换为真实成员记录", "state": "todo", "ref": "docs/reports/agents/example.json" }
+      ]
+    }
+  ]
+}
